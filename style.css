@@ -1,0 +1,401 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: gilroy;
+    src: url(/Gilroy-Black.ttf);
+}
+body {
+    background-color: black;
+    font-family: gilroy; 
+}
+html {
+    scroll-behavior: smooth;
+}
+nav {
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    background-color: black; 
+}
+.nav-text {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.nav-text h1 {
+    color: aliceblue;
+    font-size: 3vh;
+    text-transform: uppercase;
+    margin-top: 10px;
+    /* background-image: url(/utsab.jpg); */
+    background-clip: text;
+    -webkit-background-clip: text;
+    /* color: transparent; */
+}
+
+.nav-text h1:hover {
+    background: linear-gradient(to top, rgb(240, 129, 3), white);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: 3s;
+    transition-duration: .8s;
+}
+.nav-text p {
+    color: aliceblue;
+    font-size: 2vh; 
+}
+a {
+    text-decoration: none;
+}
+
+.box1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    overflow: hidden;
+    flex-wrap: nowrap;
+}
+.text {
+    height: auto;
+    width: 98%;
+    color: rgb(221, 220, 220);
+    padding-top: 20vh;
+    padding-left: 20px;
+    font-size: 23px;
+    line-height: 40px;
+}
+.box1 img {
+    height: 60vh;
+    width: 60vh;
+    border: 5px solid black;
+    border-radius: 10%;
+    margin-left: 7px;
+}
+.main-heading h1 {
+   color: aliceblue;
+   margin-left: 20px;
+   font-size: 50px;
+   padding-top: 30px;
+}
+.expertise h2 {
+    color: aliceblue;
+    font-size: 40px;
+    margin-left: 20px;
+}
+.box2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 15px;
+    padding: 5px;
+    flex-wrap: wrap;
+}
+
+.box2 .insta,
+.box2 .youtube,
+.box2 .thumbnail,
+.box2 .yt-long {
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.insta p,
+.youtube p,
+.thumbnail p,
+.yt-long p {
+    font-size: 2vh;
+    margin-bottom: 10px;
+}
+
+.insta img {
+    height: 50vh;
+}
+.youtube img {
+    height: 50vh;
+}
+.thumbnail img {
+    height: 50vh;
+    width: 70vh;
+}
+.yt-long img {
+    height: 50vh;
+    width: 60vh;
+}
+
+/* ------------------- RESPONSIVENESS ------------------- */
+
+/* Tablets and below */
+@media (max-width: 1024px) {
+    .box1 {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+    .box1 img {
+        width: 40vh;
+        height: auto;
+    }
+    .text {
+        padding-top: 5vh;
+        font-size: 20px;
+        line-height: 28px;
+    }
+    .main-heading h1,
+    .expertise h2 {
+        font-size: 36px;
+    }
+    .insta img,
+    .youtube img,
+    .thumbnail img,
+    .yt-long img {
+        height: 35vh;
+        width: auto;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+    .nav-text {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .nav-text h1 {
+        font-size: 20px;
+    }
+    .nav-text p {
+        font-size: 16px;
+    }
+    .box1 {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .box1 img {
+        width: 80%;
+        height: auto;
+    }
+    .text {
+        padding: 10px;
+        font-size: 18px;
+        line-height: 26px;
+    }
+    .main-heading h1 {
+        font-size: 28px;
+        text-align: center;  /* ✅ Now it will center on mobile */
+        margin-left: 0;      /*Remove left margin so it’s perfectly centered*/
+    }
+    .expertise h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+    .insta img,
+    .youtube img,
+    .thumbnail img,
+    .yt-long img {
+        height: auto;
+        width: 90%;
+    }
+}
+
+
+/* Contact Section */
+.contact {
+    background-color: #080808;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #ff9800; /* Gold accent */
+}
+
+.contact p {
+    font-size: 16px;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form .form-group {
+    width: 100%;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #444;
+    background-color: #111;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff9800;
+    box-shadow: 0 0 5px #ff9800;
+}
+
+.contact-form button {
+    padding: 12px;
+    background-color: #ff9800;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #e68a00;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .contact h2 {
+        font-size: 28px;
+    }
+    .contact p {
+        font-size: 14px;
+    }
+}
+
+
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer-container h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.footer-container p {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    margin: 20px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 24px;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ff9800; /* gold-orange hover effect */
+}
+
+.footer-container .copyright {
+    font-size: 12px;
+    color: #777;
+    margin-top: 20px;
+}
+
+/* Responsive footer */
+@media (max-width: 600px) {
+    .footer-container h2 {
+        font-size: 22px;
+    }
+    .social-icons a {
+        font-size: 20px;
+        margin: 0 8px;
+    }
+}
+
+.thank-you {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #080808; /* Matches the dark background */
+    padding: 40px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.thank-text {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+    color: white;
+    /* font-family: Arial, sans-serif; */
+}
+
+.thank-text h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.thank-text hr {
+    width: 50px;
+    border: 1px solid white;
+    margin: 15px 0;
+}
+
+.thank-text p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #ddd;
+}
+
+.thank-text strong {
+    color: white;
+}
+
+.thank-image {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+    background-color: #333; /* Placeholder for image */
+    height: 400px; /* Adjust later */
+    overflow: hidden;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .thank-you {
+        flex-direction: column;
+        text-align: left;
+        padding: 20px;
+    }
+    .thank-text h1 {
+        font-size: 36px;
+    }
+    .thank-image {
+        height: 250px;
+        width: 100%;
+    }
+}
+
+
